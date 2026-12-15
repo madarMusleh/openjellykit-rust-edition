@@ -1,0 +1,22 @@
+[package]
+name = "openjellykit-native"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Offline-first native desktop tools from OpenJellyKit"
+
+[dependencies]
+base64 = "0.22"
+eframe = { version = "0.33", default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
+rfd = "0.15"
+serde_json = { version = "1.0", features = ["arbitrary_precision"] }
+sha2 = "0.10"
+unicode-segmentation = "1.14"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 1
