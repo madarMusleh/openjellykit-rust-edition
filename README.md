@@ -2,7 +2,7 @@
 
 ## Native desktop edition
 
-This repository now includes an early Rust desktop application under [`native-rust/`](native-rust/README.md). It currently ships a full port of Reverse Text and four partial local tools. The original browser project remains the complete 845-route application; full native parity is still in progress. See [install instructions](native-rust/INSTALL.md), [BUILDING.md](BUILDING.md), [feature status](native-rust/FEATURE_STATUS.md), and the [route migration inventory](FEATURE_INVENTORY.md).
+This is a vibe-coded fork of the original [OpenJellyKit project](https://github.com/OpenJellyKit/openjellykit), an offline-first collection of 800+ browser tools. It preserves the original web application and includes source for an early native Rust desktop edition. The native app is still in progress: Reverse Text matches the original behavior, while four other tools are partial ports.
 
 **Open Jellykit** is the open-source codebase behind [Open Jellykit](https://www.openjellykit.com): a static website of 800+ small browser tools for PDFs, images, audio, video, code, data, text, design, calculators, security, business, social, and files.
 
